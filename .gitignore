@@ -1,0 +1,72 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Data and models
+data/
+models/
+*.pkl
+*.joblib
+*.csv
+*.h5
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs
+*.png
+*.jpg
+*.pdf
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# Misc
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
