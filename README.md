@@ -121,21 +121,25 @@ Each module can also be run standalone — `python src/preprocessing.py` perform
 
 ### Cross-validated RMSE on the training split (5-fold)
 
-| Model              | RMSE (mean ± std) | Indicative |
-|--------------------|-------------------|-----------:|
-| Linear Regression  | _to fill_         |     ~0.72  |
-| Ridge              | _to fill_         |     ~0.72  |
-| Lasso              | _to fill_         |     ~0.76  |
-| Random Forest      | _to fill_         |     ~0.51  |
-| Gradient Boosting  | _to fill_         |     ~0.54  |
+| Model              | RMSE (mean ± std)     |
+|--------------------|----------------------:|
+| Linear Regression  | 0.7205 ± 0.0139       |
+| Ridge              | 0.7205 ± 0.0139       |
+| Lasso              | 1.1562 ± 0.0122       |
+| Random Forest      | 0.5109 ± 0.0116       |
+| Gradient Boosting  | 0.5321 ± 0.0116       |
+
+**Winner:** Random Forest (RMSE = 0.5109)
 
 ### Held-out test set (best tuned model)
 
-| Metric | Value     |
-|--------|-----------|
-| RMSE   | _to fill_ |
-| MAE    | _to fill_ |
-| R²     | _to fill_ |
+Best model: **Random Forest** with `n_estimators=200, max_depth=None, min_samples_split=2`
+
+| Metric | Value |
+|--------|------:|
+| RMSE   | 0.5038 |
+| MAE    | 0.3268 |
+| R²     | 0.8063 |
 
 Diagnostic figures: `models/predicted_vs_actual.png`, `models/residuals_distribution.png`, `models/feature_importance.png`.
 
